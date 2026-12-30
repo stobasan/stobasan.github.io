@@ -1,0 +1,9 @@
+{
+  "name": "Michał Stobiński",
+  "short_name": "Michał",
+  "description": "HTML5, CSS3, JS, and beyond...",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "lang": "en"
+}
